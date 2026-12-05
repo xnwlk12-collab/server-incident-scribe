@@ -4,6 +4,9 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](pyproject.toml)
 
+![server-incident-scribe demo (mock mode, no API key)](assets/demo.gif)
+*Real terminal recording of local redaction and Korean report generation in deterministic `--mock` mode (no API key, no network calls).*
+
 **Turn raw IDC server, SAN, and backup logs into customer-ready Korean/English incident reports with Grok — without a single IP, hostname, WWN, or serial number ever leaving your machine.**
 
 Zero third-party runtime dependencies. Runs as a standalone CLI (`scribe`) or as an MCP server (`scribe mcp`) for Grok Build and Grok Bot.
