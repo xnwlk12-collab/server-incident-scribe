@@ -1,0 +1,28 @@
+# Secrets & environment files
+.env
+.env.*
+
+# Local redaction mapping files (NEVER commit these)
+.scribe-mapping.json
+*.scribe-map.json
+*.map.json
+*-mapping.json
+
+# Python build / test artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
