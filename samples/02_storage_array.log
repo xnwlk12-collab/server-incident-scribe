@@ -1,0 +1,6 @@
+2026-12-05T02:14:06Z san-ctrl-a.seoul-idc.example WARN [FC-PORT] Array: san-ctrl-a.seoul-idc.example Serial Number: SN-STG-904218A Port: FC-0/1 WWN: 50:06:01:60:88:60:12:34 CRC error count exceeded threshold (crc_err=412)
+2026-12-05T02:14:11Z san-ctrl-a.seoul-idc.example ERROR [DOM] Controller S/N: SN-STG-904218A SFP+ RX optical power dropped to -16.8 dBm (min threshold -12.0 dBm) on MAC 00:00:5e:00:53:a1
+2026-12-05T02:14:12Z san-ctrl-a.seoul-idc.example CRITICAL [FC-PORT] Link down on port FC-0/1 (target=kr-db-prod-01.seoul-idc.example, mgmt_ip=192.0.2.20, mgmt_ipv6=2001:db8:100::20)
+2026-12-05T02:14:15Z san-ctrl-a.seoul-idc.example INFO [ALERT] SNMP trap dispatched to 203.0.113.50 and email alert sent to noc-alerts@example-idc.test
+2026-12-05T02:37:54Z san-ctrl-a.seoul-idc.example INFO [DOM] Transceiver replaced on FC-0/1 (new S/N: SN-SFP-774102K), RX power=-3.1 dBm, TX power=-2.4 dBm
+2026-12-05T02:38:00Z san-ctrl-a.seoul-idc.example INFO [FC-PORT] Link up 16Gbps on port FC-0/1 WWN: 50:06:01:60:88:60:12:34

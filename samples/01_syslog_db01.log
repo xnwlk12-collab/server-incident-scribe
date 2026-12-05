@@ -1,0 +1,9 @@
+Dec  5 02:14:07 kr-db-prod-01 kernel: qla2xxx [0000:3b:00.0]-8018:1: ADAPTER RESET ISSUED nexus=1:0:2 port=50:06:01:60:88:60:12:34
+Dec  5 02:14:09 kr-db-prod-01 kernel: sd 1:0:2:1: [sdc] tag#412 FAILED Result: hostbyte=DID_TRANSPORT_DISRUPTED driverbyte=DRIVER_OK
+Dec  5 02:14:09 kr-db-prod-01 kernel: blk_update_request: I/O error, dev sdc, sector 84920192 op 0x1:(WRITE)
+Dec  5 02:14:10 kr-db-prod-01 multipathd[1428]: sdc: mark as failed on path naa.600601601234567890abcdef12345678
+Dec  5 02:14:10 kr-db-prod-01 multipathd[1428]: mpatha: remaining active paths: 1 (failover to path 50:06:01:60:88:60:12:35)
+Dec  5 02:18:44 kr-db-prod-01 sshd[19204]: Accepted publickey for idc_ops01 from 198.51.100.42 port 54122 ssh2
+Dec  5 02:19:02 kr-db-prod-01 sudo: idc_ops01 : TTY=pts/0 ; PWD=/home/idc_ops01 ; USER=root ; COMMAND=/sbin/multipath -ll
+Dec  5 02:38:11 kr-db-prod-01 kernel: qla2xxx [0000:3b:00.0]-500a:1: LOOP UP detected (16 Gbps) on 50:06:01:60:88:60:12:34
+Dec  5 02:38:13 kr-db-prod-01 multipathd[1428]: sdc: reinstated on mpatha (active paths: 2)

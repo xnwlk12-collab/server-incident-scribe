@@ -1,0 +1,7 @@
+[2026-12-05 02:00:01] INFO  [VeeamBKP] Job "Nightly_OracleDB_Full" started. Backup Server: bkp-proxy01.seoul-idc.example (192.0.2.45)
+[2026-12-05 02:00:02] INFO  [VeeamBKP] Initiated by: CORP\svc_veeam_bkp | Target Client: kr-db-prod-01.seoul-idc.example (192.0.2.10)
+[2026-12-05 02:14:18] WARN  [VeeamBKP] Storage snapshot quiesce latency spike on LUN naa.600601601234567890abcdef12345678 (timeout=45s)
+[2026-12-05 02:15:03] ERROR [VeeamBKP] Job "Nightly_OracleDB_Full" failed: I/O timeout reading disk block from 192.0.2.10 via proxy bkp-proxy01.seoul-idc.example
+[2026-12-05 02:15:04] INFO  [VeeamBKP] Failure notification emailed to customer-dba@customer-corp.example
+[2026-12-05 02:45:10] INFO  [VeeamBKP] Manual retry triggered by user=kim.minsu on bkp-proxy01.seoul-idc.example
+[2026-12-05 03:12:41] INFO  [VeeamBKP] Job "Nightly_OracleDB_Full" completed successfully (1.42 TB transferred, 0 errors).
