@@ -1,0 +1,10 @@
+Engineer: kim.minsu (kim.minsu@example-idc.test)
+Rack / Cage: Rack B-04 (Synthetic IDC Lab)
+
+Notes:
+- 02:16: Paged by NOC for FC link down alert on san-ctrl-a and Veeam backup failure on bkp-proxy01.
+- 02:19: SSH'd into kr-db-prod-01 (192.0.2.10) as idc_ops01 from jumpbox 198.51.100.42. Confirmed mpatha still had 1 active path, DB transactions unaffected.
+- 02:27: Physically inspected san-ctrl-a (Service Tag: ST-RACK04-8821, MAC 00:00:5e:00:53:a1). Amber LED on FC-0/1. DOM showed RX -16.8 dBm.
+- 02:35: Swapped faulty 16G FC SFP+ on FC-0/1 with spare SN-SFP-774102K. Link came right back up at 16Gbps, RX -3.1 dBm.
+- 02:39: Confirmed both paths active on kr-db-prod-01. Re-ran nightly backup on bkp-proxy01; completed cleanly at 03:12.
+- Action item: Open vendor RMA for removed SFP+ from SN-STG-904218A and email summary to customer-dba@customer-corp.example.
