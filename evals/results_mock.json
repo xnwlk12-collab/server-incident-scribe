@@ -1,0 +1,86 @@
+{
+  "mode": "mock",
+  "model": "deterministic-mock (grok-4.7 schema)",
+  "language": "ko",
+  "generated_at": "2026-12-05T13:29:53.196427+00:00",
+  "note": "Redaction leak rate (0.0%) is measured on real local redaction code. Report generation uses deterministic mock fixtures (pipeline check only; not a measure of Grok model RCA quality).",
+  "summary": {
+    "total_cases": 5,
+    "total_secrets_checked": 37,
+    "total_leaked_tokens": 0,
+    "redaction_leak_rate": 0.0,
+    "all_pipeline_checks_passed": true,
+    "all_hypotheses_labeled": true,
+    "all_have_evidence": true,
+    "live_rca_accuracy_status": "pending (mock mode uses deterministic canned fixtures to verify pipeline/schema wiring only)",
+    "live_rca_match_count": null,
+    "live_rca_match_rate": null
+  },
+  "cases": [
+    {
+      "case_id": "disk_smart_failure",
+      "category": "Disk (SMART/Media)",
+      "secrets_checked": 6,
+      "leaked_tokens": [],
+      "leak_rate": 0.0,
+      "unique_tokens_redacted": 6,
+      "hypothesis_labeled": true,
+      "has_evidence_lines": true,
+      "pipeline_check_passed": true,
+      "report_title": "HOST_1 디스크 SMART 미디어 불량 및 I/O 오류 보고서",
+      "live_rca_matched": null
+    },
+    {
+      "case_id": "raid_degraded_rebuild",
+      "category": "RAID (Degraded/Rebuild)",
+      "secrets_checked": 7,
+      "leaked_tokens": [],
+      "leak_rate": 0.0,
+      "unique_tokens_redacted": 6,
+      "hypothesis_labeled": true,
+      "has_evidence_lines": true,
+      "pipeline_check_passed": true,
+      "report_title": "HOST_1 RAID 볼륨 Degraded 및 리빌드 지연 보고서",
+      "live_rca_matched": null
+    },
+    {
+      "case_id": "network_lacp_flap",
+      "category": "Network (LACP/BGP)",
+      "secrets_checked": 9,
+      "leaked_tokens": [],
+      "leak_rate": 0.0,
+      "unique_tokens_redacted": 7,
+      "hypothesis_labeled": true,
+      "has_evidence_lines": true,
+      "pipeline_check_passed": true,
+      "report_title": "HOST_1 LACP 링크 플랩 및 BGP 세션 단절 보고서",
+      "live_rca_matched": null
+    },
+    {
+      "case_id": "backup_snapshot_timeout",
+      "category": "Backup / SAN (SFP+/Veeam)",
+      "secrets_checked": 9,
+      "leaked_tokens": [],
+      "leak_rate": 0.0,
+      "unique_tokens_redacted": 9,
+      "hypothesis_labeled": true,
+      "has_evidence_lines": true,
+      "pipeline_check_passed": true,
+      "report_title": "HOST_1 SAN 경로 장애 및 HOST_3 백업 작업 실패 보고서",
+      "live_rca_matched": null
+    },
+    {
+      "case_id": "tls_cert_expiry",
+      "category": "TLS Certificate Expiry",
+      "secrets_checked": 6,
+      "leaked_tokens": [],
+      "leak_rate": 0.0,
+      "unique_tokens_redacted": 5,
+      "hypothesis_labeled": true,
+      "has_evidence_lines": true,
+      "pipeline_check_passed": true,
+      "report_title": "HOST_1 TLS 인증서 만료로 인한 HTTPS 핸드셰이크 장애 보고서",
+      "live_rca_matched": null
+    }
+  ]
+}
